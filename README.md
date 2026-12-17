@@ -38,8 +38,11 @@ The game “Galaga” written in C++.
 ## Участники проекта
 
 Кирилл Мякин `https://github.com/Kirillka009`
+
 Дубков Даниил`https://github.com/Xiwffy`
+
 Лукьянов Андрей `https://github.com/zoloTEAM`
+
 Белов Леонид `https://github.com/waytdark47`
 
 ## Технологии
